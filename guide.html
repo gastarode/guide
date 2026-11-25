@@ -1,0 +1,63 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dein Guide | gastaro</title><meta name="robots" content="noindex"><link rel="stylesheet" href="style.css?v=4"></head><body>
+<div class="wrap">
+<header><a class="mark" href="index.html">gastaro</a></header>
+
+<div class="hero" style="grid-template-columns:1fr;padding-bottom:24px">
+ <div>
+  <span class="lbl"><i class="dot"></i><span id="hi">euer guide ist freigeschaltet</span> und kommt auch per Mail</span>
+  <h1>so nutzt ihr den guide richtig: <span style="color:var(--salbei)">in 10 minuten, mit dem handy.</span></h1>
+  <p class="sub">Öffnet ihn, geht euren Auftritt so durch, wie ein neuer Gast es tut, und setzt pro Punkt einen Handgriff um.</p>
+ </div>
+</div>
+
+<div class="glass pv">
+ <div class="bw" aria-hidden="true"><i></i><div class="book"><em>gastaro</em><b>7 dinge, die gäste prüfen.</b><span>ein guide für die gastro</span></div></div>
+ <div class="book2">
+  <h2 style="margin:0">euer guide, bereit zum öffnen.</h2>
+  <p style="opacity:.82">Sieben Prüfpunkte, ein Handgriff pro Punkt, dazu die Vorlage für die monatliche Auswertung und der Redaktionsplan.</p>
+  <div><a class="btn" href="gastaro-guide.pdf" style="margin-top:8px">Guide öffnen</a></div>
+  <p class="note" style="margin-top:0">Lieber später am Rechner? Der Link kommt auch per Mail.</p>
+ </div>
+</div>
+
+<section>
+ <span class="lbl">so geht ihr vor</span>
+ <h2>drei schritte, dann wisst ihr, wo ihr steht.</h2>
+ <ul class="clean">
+  <li><div><b>prüfen.</b> Öffnet euren Instagram-Auftritt und geht die sieben Punkte der Reihe nach durch.</div></li>
+  <li><div><b>umsetzen.</b> Notiert bei jedem Punkt, ob er passt, und setzt den Handgriff um, der am schnellsten geht.</div></li>
+  <li><div><b>nachsehen.</b> Nutzt die Vorlage am Ende, um einmal im Monat hinzuschauen, was wirkt.</div></li>
+ </ul>
+</section>
+
+<section>
+ <span class="lbl">das klären wir im gespräch</span>
+ <h2>drei dinge, die der guide nur anstößt.</h2>
+ <div class="grid g3">
+  <div class="glass"><h3>euer stärkstes motiv.</h3><p>Welches Gericht, welcher Raum oder welcher Moment Gäste am meisten anzieht.</p><span class="lock">im erstgespräch</span></div>
+  <div class="glass"><h3>euer takt.</h3><p>Wie oft ihr postet, damit es zu eurem Alltag passt.</p><span class="lock">im erstgespräch</span></div>
+  <div class="glass"><h3>euer wunschgast.</h3><p>Wen ihr erreichen wollt und wie euer Profil ihn anspricht.</p><span class="lock">im erstgespräch</span></div>
+ </div>
+</section>
+
+<section id="termin">
+ <span class="lbl">euer nächster schritt</span>
+ <h2>wählt einen termin für euer erstgespräch.</h2>
+ <div class="glass bk">
+  <div>
+   <p style="opacity:.82;margin:0">Wir schauen uns an, wo euer Auftritt gerade steht und was wir daraus machen würden.</p>
+   <ul class="chks"><li>30 Minuten, kostenlos und unverbindlich</li><li>Kein Pitch, wenn wir keinen Fit sehen</li><li>Eine konkrete Einschätzung zu eurem Auftritt</li></ul>
+   <button class="btn" id="show" type="button">Termin auswählen</button>
+   <p class="note">Beim Laden des Kalenders werden Daten an Calendly übertragen.</p>
+  </div>
+  <div class="frame" id="frame"></div>
+ </div>
+</section>
+
+<footer><span>gastaro · @gastaro.de</span><span><a href="https://gastaro.de/impressum.html">Impressum</a> · <a href="https://gastaro.de/datenschutz.html">Datenschutz</a></span></footer>
+</div>
+<script>
+try{const d=JSON.parse(sessionStorage.getItem("gastaro_lead")||"{}");if(d.vorname)document.getElementById("hi").textContent=d.vorname.toLowerCase()+", euer guide ist freigeschaltet"}catch(_){}
+document.getElementById("show").onclick=function(){const f=document.getElementById("frame");f.innerHTML='<iframe src="https://calendly.com/kontakt-gastaro/30min?hide_gdpr_banner=1&background_color=ffffff" title="Termin buchen"></iframe>';f.classList.add("show");this.style.display="none"};
+</script></body></html>
