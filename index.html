@@ -1,7 +1,7 @@
 <!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>7 dinge, die gäste prüfen | gastaro</title>
 <meta name="description" content="Kostenloser Guide für die Gastro: 7 Dinge, die Gäste prüfen, bevor sie bei euch reservieren. In 10 Minuten durch.">
-<meta name="robots" content="noindex"><link rel="stylesheet" href="style.css?v=4"></head><body>
+<meta name="robots" content="noindex"><link rel="stylesheet" href="style.css?v=5"></head><body>
 <div class="wrap">
 <header><a class="mark" href="#">gastaro</a></header>
 
@@ -28,9 +28,9 @@
  <span class="lbl">was ihr lernt</span>
  <h2>drei hebel für mehr gäste, die ihr heute noch nutzen könnt.</h2>
  <div class="grid g3">
-  <div class="glass vc"><div class="m m1" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="a"></i><i></i><i></i><i></i><i></i></div><h3>ob euer auftritt zum laden passt.</h3><p>Ihr geht euer Profil durch, so wie ein neuer Gast es tut, und seht sofort, wo es hakt.</p></div>
-  <div class="glass vc"><div class="m m2" aria-hidden="true"><span>mo</span><span>di</span><span>mi</span><span>do</span><span>fr</span><span>sa</span><span>so</span><b></b><b class="a"></b><b></b><b class="a"></b><b></b><b class="a"></b><b></b></div><h3>einen takt, den ihr halten könnt.</h3><p>Wie oft ihr postet, damit es dauerhaft läuft, auch wenn der Laden voll ist.</p></div>
-  <div class="glass vc"><div class="m m3" aria-hidden="true"><em>paare am abend</em><em class="a">freunde am wochenende</em><em>mittagsgäste</em><em>familien</em></div><h3>wer euer wunschgast ist.</h3><p>Damit nicht irgendwer kommt, sondern die Gäste, die zu euch passen.</p></div>
+  <div class="glass vc"><figure class="ph"><img src="hebel-1.jpg" alt="Pasta mit Burrata auf dunklem Tisch" loading="lazy"><figcaption>Beispielbild</figcaption></figure><h3>ob euer auftritt zum laden passt.</h3><p>Ihr geht euer Profil durch, so wie ein neuer Gast es tut, und seht sofort, wo es hakt.</p></div>
+  <div class="glass vc"><figure class="ph"><img src="hebel-2.jpg" alt="Zimtschnecken im Backstubenregal" loading="lazy"><figcaption>Beispielbild</figcaption></figure><h3>einen takt, den ihr halten könnt.</h3><p>Wie oft ihr postet, damit es dauerhaft läuft, auch wenn der Laden voll ist.</p></div>
+  <div class="glass vc"><figure class="ph"><img src="hebel-3.jpg" alt="Gedeckter Tisch mit Speisekarte" loading="lazy"><figcaption>Beispielbild</figcaption></figure><h3>wer euer wunschgast ist.</h3><p>Damit nicht irgendwer kommt, sondern die Gäste, die zu euch passen.</p></div>
  </div>
 </section>
 
@@ -113,8 +113,8 @@
 <footer><span>gastaro · @gastaro.de</span><span><a href="https://gastaro.de/impressum.html">Impressum</a> · <a href="https://gastaro.de/datenschutz.html">Datenschutz</a></span></footer>
 </div>
 <script>
-// Ziel für die Formulardaten (z. B. Make-Webhook). Leer = nur lokal speichern.
-const FORM_ENDPOINT="";
+// Ziel für die Formulardaten: Web-App-URL des Google-Apps-Scripts (leadmagnet/formular-apps-script.gs).
+const FORM_ENDPOINT="https://script.google.com/macros/s/AKfycbyC1KaAQlGNN_FVIxM5UicyzUyd5npW0kcGJPGD-P2WJCyMsDNfuUEfydbAKje1BMQd7g/exec";
 const $=s=>document.querySelector(s);let betrieb="";
 const bars=[...document.querySelectorAll(".steps span")];
 function go(n){document.querySelectorAll(".step").forEach(e=>e.classList.toggle("show",e.dataset.s==n));bars.forEach((b,i)=>b.classList.toggle("on",i<n))}
@@ -125,6 +125,6 @@ $("#f").addEventListener("submit",async e=>{e.preventDefault();const em=$("#em")
  if(!$("#ok").checked){$("#e3").textContent="Bitte die Einwilligung bestätigen.";return}
  const d={typ:betrieb,vorname:$("#vn").value.trim(),betrieb:$("#bn").value.trim(),email:em,quelle:new URLSearchParams(location.search).get("r")||"brief",zeit:new Date().toISOString()};
  try{sessionStorage.setItem("gastaro_lead",JSON.stringify({vorname:d.vorname}))}catch(_){}
- if(FORM_ENDPOINT){try{await fetch(FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(d)})}catch(_){}}
+ if(FORM_ENDPOINT){try{await fetch(FORM_ENDPOINT,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify(d)})}catch(_){}}
  location.href="guide.html";});
 </script></body></html>
