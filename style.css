@@ -284,3 +284,10 @@ h1 em,h2 em{line-height:1.05;display:inline}
 @media(max-width:520px){.cal-f{grid-template-columns:1fr}}
 
 .glass.dk .note a{color:#FAFBF7}
+
+/* Direkter Download */
+.dl{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:28px}
+.dl .btn{margin:0}
+.glass.dk .btn.ghost{background:transparent;color:#FAFBF7;border:1px solid rgba(233,239,225,.4)}
+.glass.dk .btn.ghost:hover{background:rgba(233,239,225,.1)}
+ul.clean a{color:#2E6B3E;font-weight:600}
