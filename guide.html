@@ -1,11 +1,11 @@
 <!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dein Guide | gastaro</title><meta name="robots" content="noindex"><link rel="stylesheet" href="style.css?v=22"></head><body>
+<title>Dein Guide | gastaro</title><meta name="robots" content="noindex"><link rel="stylesheet" href="style.css?v=23"></head><body>
 <div class="wrap">
 <header><a class="mark" href="index.html">gastaro</a></header>
 
 <div class="hero" style="grid-template-columns:1fr;padding-bottom:24px">
  <div>
-  <span class="lbl"><i class="dot"></i><span id="hi">euer guide ist freigeschaltet</span> und kommt auch per Mail</span>
+  <span class="lbl"><i class="dot"></i><span id="hi">euer guide ist auf dem weg in euer postfach</span></span>
   <h1>so nutzt ihr den guide richtig: <em>in 10 minuten, mit dem handy.</em></h1>
   <p class="sub">Geht euren Auftritt so durch, wie ein neuer Gast es tut, und setzt pro Punkt <strong>einen Handgriff</strong> um. Das reicht, um <strong>heute noch</strong> etwas zu verbessern.</p>
  </div>
@@ -14,10 +14,10 @@
 <div class="glass pv dk">
  <div class="bw" aria-hidden="true"><i></i><div class="book"><em>gastaro</em><b>7 dinge, die gäste prüfen.</b><span>ein guide für die gastro</span></div></div>
  <div class="book2">
-  <h2 style="margin:0">euer guide, <em>bereit zum öffnen.</em></h2>
+  <h2 style="margin:0">euer guide <em>ist unterwegs.</em></h2>
+  <p style="opacity:.82">Er hängt als PDF an der Mail an eure Adresse.</p>
   <p style="opacity:.82"><strong>Sieben Prüfpunkte</strong>, ein Handgriff pro Punkt, dazu die Vorlage für die monatliche Auswertung und der <strong>Redaktionsplan</strong>.</p>
-  <div><a class="btn" href="gastaro-guide.pdf" style="margin-top:8px">Guide öffnen</a></div>
-  <p class="note" style="margin-top:0">Lieber später am Rechner? Der Link kommt auch per Mail.</p>
+    <p class="note" style="margin-top:0">Noch nichts angekommen? Schaut im Spam-Ordner nach oder <a href="index.html#formular">tragt euch hier noch einmal ein</a>.</p>
  </div>
 </div>
 
@@ -76,7 +76,7 @@ try{var n=new Date(),t=new Date(n.getFullYear(),11,24,18,0,0),d=Math.ceil((t-n)/
 if(d>0&&d<=60){document.querySelectorAll(".cd").forEach(function(e){e.textContent="noch "+d+(d===1?" tag":" tage")+" bis heiligabend."})}else{document.querySelectorAll(".live").forEach(function(e){e.style.display="none"})}}catch(e){}
 </script>
 <script>
-try{const d=JSON.parse(sessionStorage.getItem("gastaro_lead")||"{}");if(d.vorname)document.getElementById("hi").textContent=d.vorname.toLowerCase()+", euer guide ist freigeschaltet"}catch(_){}
+try{const d=JSON.parse(sessionStorage.getItem("gastaro_lead")||"{}");if(d.vorname)document.getElementById("hi").textContent=d.vorname.toLowerCase()+", euer guide ist auf dem weg in euer postfach"}catch(_){}
 
 (function(){
  var EP="https://script.google.com/macros/s/AKfycbyC1KaAQlGNN_FVIxM5UicyzUyd5npW0kcGJPGD-P2WJCyMsDNfuUEfydbAKje1BMQd7g/exec";

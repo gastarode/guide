@@ -282,3 +282,5 @@ h1 em,h2 em{line-height:1.05;display:inline}
 .cal-f .cf label{display:block;margin:8px 0 4px}
 .cal-f .cf input{width:100%}
 @media(max-width:520px){.cal-f{grid-template-columns:1fr}}
+
+.glass.dk .note a{color:#FAFBF7}
